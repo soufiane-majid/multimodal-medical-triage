@@ -1,0 +1,25 @@
+# Environnement Python (ne pas suivre)
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sécurité : garder un vrai .env hors du dépôt (le modèle est .env.example)
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Caches locaux
+pip-*/
+torchinductor_*/
+.ipynb_checkpoints/
+*.log
+.pytest_cache/
+
+rapport/
