@@ -1,0 +1,162 @@
+[
+  {
+    "source_id": "duggan2005",
+    "disease": "Atelectasis",
+    "title": "Pulmonary atelectasis: a pathogenic perioperative entity",
+    "publisher": "Anesthesiology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15791115/",
+    "publication_date": "2005",
+    "section": "Physiopathologie",
+    "passage": "L'atélectasie est un collapsus du parenchyme pulmonaire, fréquent en postopératoire ou en cas d'obstruction bronchique. Elle se traduit par une opacité avec attraction des structures adjacentes. La prévention repose sur la mobilisation précoce et la spirométrie incitative."
+  },
+  {
+    "source_id": "mcdonagh2021",
+    "disease": "Cardiomegaly",
+    "title": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+    "publisher": "European Heart Journal",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34447992/",
+    "publication_date": "2021",
+    "section": "Diagnostic",
+    "passage": "La cardiomégalie radiologique est un signe d'insuffisance cardiaque. L'échocardiographie est l'examen clé. Rechercher dyspnée, orthopnée et œdèmes ; les peptides natriurétiques (BNP/NT-proBNP) aident au diagnostic."
+  },
+  {
+    "source_id": "light1972",
+    "disease": "Effusion",
+    "title": "Pleural effusions: the diagnostic separation of transudates and exudates",
+    "publisher": "Annals of Internal Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4642731/",
+    "publication_date": "1972",
+    "section": "Diagnostic",
+    "passage": "L'épanchement pleural se traduit par un comblement des culs-de-sac. Les critères de Light distinguent exsudat et transsudat (rapports protéines et LDH). L'étiologie dépend du contexte clinique et de l'analyse du liquide pleural."
+  },
+  {
+    "source_id": "who-pneumonia",
+    "disease": "Infiltration",
+    "title": "Pneumonia (WHO fact sheet)",
+    "publisher": "World Health Organization",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia",
+    "publication_date": "2023",
+    "section": "Présentation clinique",
+    "passage": "Les infiltrats pulmonaires (opacités non systématisées) sont évocateurs de pneumonie, d'œdème ou d'hémorragie. La pneumonie se manifeste par fièvre, toux et dyspnée ; le diagnostic repose sur la clinique et l'imagerie."
+  },
+  {
+    "source_id": "macmahon2017-mass",
+    "disease": "Mass",
+    "title": "Guidelines for Management of Incidental Pulmonary Nodules (Fleischner Society)",
+    "publisher": "Radiology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28240562/",
+    "publication_date": "2017",
+    "section": "Définition",
+    "passage": "Une masse pulmonaire est une opacité de plus de 3 cm. Elle doit faire évoquer un processus néoplasique jusqu'à preuve du contraire et justifie un avis spécialisé rapide et un bilan d'imagerie complémentaire."
+  },
+  {
+    "source_id": "macmahon2017-nodule",
+    "disease": "Nodule",
+    "title": "Guidelines for Management of Incidental Pulmonary Nodules (Fleischner Society)",
+    "publisher": "Radiology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28240562/",
+    "publication_date": "2017",
+    "section": "Surveillance",
+    "passage": "Un nodule pulmonaire est une opacité arrondie de moins de 3 cm. Le risque de malignité dépend de la taille, de la morphologie et du contexte. Les recommandations Fleischner définissent le rythme de surveillance par imagerie."
+  },
+  {
+    "source_id": "metlay2019-pneumonia",
+    "disease": "Pneumonia",
+    "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia (ATS/IDSA)",
+    "publisher": "American Journal of Respiratory and Critical Care Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31573350/",
+    "publication_date": "2019",
+    "section": "Prise en charge",
+    "passage": "La pneumonie communautaire se manifeste par fièvre, toux, expectorations et dyspnée. Les critères de gravité (tachypnée, hypotension, confusion, SpO2 basse) orientent vers une hospitalisation. L'antibiothérapie dépend de la sévérité et des comorbidités."
+  },
+  {
+    "source_id": "macduff2010",
+    "disease": "Pneumothorax",
+    "title": "Management of spontaneous pneumothorax (BTS Pleural Disease Guideline)",
+    "publisher": "Thorax",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20696690/",
+    "publication_date": "2010",
+    "section": "Urgence",
+    "passage": "Le pneumothorax spontané se traduit par une douleur thoracique brutale et une dyspnée. Une forme compressive (déviation médiastinale, instabilité hémodynamique) est une urgence vitale exigeant une décompression immédiate."
+  },
+  {
+    "source_id": "metlay2019-consolidation",
+    "disease": "Consolidation",
+    "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia (ATS/IDSA)",
+    "publisher": "American Journal of Respiratory and Critical Care Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31573350/",
+    "publication_date": "2019",
+    "section": "Imagerie",
+    "passage": "Une consolidation alvéolaire (opacité dense, souvent lobaire, avec bronchogramme aérique) est évocatrice de pneumonie. Elle doit être confrontée aux signes cliniques (fièvre, toux) et au bilan biologique."
+  },
+  {
+    "source_id": "mcdonagh2021-edema",
+    "disease": "Edema",
+    "title": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+    "publisher": "European Heart Journal",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34447992/",
+    "publication_date": "2021",
+    "section": "Prise en charge",
+    "passage": "L'œdème pulmonaire cardiogénique associe dyspnée, orthopnée et crépitants. La radiographie montre un syndrome interstitiel/alvéolaire bilatéral. La prise en charge urgente comprend oxygène et diurétiques de l'anse."
+  },
+  {
+    "source_id": "vogelmeier2017",
+    "disease": "Emphysema",
+    "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD (GOLD)",
+    "publisher": "American Journal of Respiratory and Critical Care Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28128970/",
+    "publication_date": "2017",
+    "section": "Diagnostic",
+    "passage": "L'emphysème (destruction alvéolaire, souvent lié au tabac) se traduit par une hyperclarté pulmonaire et un aplatissement des coupoles. Le diagnostic de BPCO repose sur la spirométrie (VEMS/CVF < 0,7 après bronchodilatateur)."
+  },
+  {
+    "source_id": "raghu2015",
+    "disease": "Fibrosis",
+    "title": "Treatment of Idiopathic Pulmonary Fibrosis (ATS/ERS/JRS/ALAT)",
+    "publisher": "American Journal of Respiratory and Critical Care Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26177183/",
+    "publication_date": "2015",
+    "section": "Diagnostic",
+    "passage": "La fibrose pulmonaire idiopathique se manifeste par une toux sèche et une dyspnée progressive. L'imagerie montre des réticulations et un rayon de miel. Le diagnostic repose sur la TDM haute résolution et la discussion multidisciplinaire."
+  },
+  {
+    "source_id": "ats2004",
+    "disease": "Pleural_Thickening",
+    "title": "Diagnosis and initial management of nonmalignant diseases related to asbestos",
+    "publisher": "American Journal of Respiratory and Critical Care Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15355871/",
+    "publication_date": "2004",
+    "section": "Diagnostic",
+    "passage": "Les plaques et l'épaississement pleural, souvent liés à l'amiante, se traduisent par des opacités pleurales circonscrites. Une douleur thoracique ou un épanchement associé doit faire évoquer une atteinte maligne."
+  },
+  {
+    "source_id": "radiopaedia-hernia",
+    "disease": "Hernia",
+    "title": "Hiatus hernia",
+    "publisher": "Radiopaedia",
+    "url": "https://radiopaedia.org/articles/hiatus-hernia",
+    "publication_date": "2024",
+    "section": "Signes radiologiques",
+    "passage": "Une hernie hiatale se traduit sur la radiographie thoracique par une opacité rétrocardiaque, avec parfois un niveau hydro-aérique rétrocardiaque (poche gastrique intrathoracique). Elle est souvent fortuite ; les formes volumineuses peuvent se compliquer."
+  },
+  {
+    "source_id": "fahling2017",
+    "disease": "Contraste_iodé",
+    "title": "Understanding and preventing contrast-induced acute kidney injury",
+    "publisher": "Nature Reviews Nephrology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28138128/",
+    "publication_date": "2017",
+    "section": "Contre-indications",
+    "passage": "Les produits de contraste iodés sont contre-indiqués en cas d'allergie sévère. Le risque de néphropathie est majoré par l'insuffisance rénale, le diabète et la déshydratation. Prévention : hydratation et dose minimale."
+  },
+  {
+    "source_id": "rajpurkar2018",
+    "disease": "Limites_IA",
+    "title": "Deep learning for chest radiograph diagnosis: CheXNeXt compared with practicing radiologists",
+    "publisher": "PLOS Medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30457988/",
+    "publication_date": "2018",
+    "section": "Limites",
+    "passage": "Les modèles d'apprentissage profond sur radiographies peuvent produire des faux positifs et faux négatifs. Leurs prédictions ne remplacent pas l'interprétation d'un radiologue et doivent être confrontées à l'examen clinique."
+  }
+]

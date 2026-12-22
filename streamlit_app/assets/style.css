@@ -1,0 +1,68 @@
+/* Clinical workstation — neutral surfaces and one accent. */
+:root {
+  --ink: #26333b;
+  --muted: #596970;
+  --line: #d6dde0;
+  --paper: #fff;
+  --accent: #245c68;
+}
+html, body, [data-testid="stAppViewContainer"], [data-testid="stSidebar"] {
+  font-family: "IBM Plex Sans", "Source Sans 3", "Inter", "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+}
+[data-testid="stMainBlockContainer"] { max-width: 1600px; padding: 1.8rem 2.4rem 5rem; }
+[data-testid="stSidebar"] { border-right: 1px solid var(--line); background: #ebeff1; }
+[data-testid="stSidebarContent"] { padding-top: .5rem; }
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] { gap: .52rem; }
+[data-testid="stSidebar"] h2 { font-size: 1.03rem; margin: 0; }
+[data-testid="stSidebar"] label { font-size: .80rem; }
+[data-testid="stHeader"] { background: #f6f7f8; border-bottom: 1px solid var(--line); }
+h1, h2, h3, h4 { letter-spacing: -.025em; font-weight: 600 !important; }
+h1 { font-size: 1.65rem !important; padding: 0 !important; }
+h2 { font-size: 1.2rem !important; }
+h3 { font-size: 1.03rem !important; }
+[data-testid="stMarkdownContainer"] p { line-height: 1.56; }
+[data-testid="stTabs"] [role="tablist"] { gap: 1.4rem; border-bottom: 1px solid var(--line); }
+[data-testid="stTabs"] button[role="tab"] { padding: .7rem .12rem; font-weight: 600; font-size: .88rem; }
+[data-testid="stTabs"] button[aria-selected="true"] { color: var(--accent); }
+[data-testid="stButton"] button, [data-testid="stDownloadButton"] button {
+  border-radius: 4px; font-weight: 600; box-shadow: none;
+}
+[data-testid="stTextInput"] input, [data-testid="stTextArea"] textarea,
+[data-testid="stSelectbox"] [data-baseweb="select"] > div { border-radius: 4px; }
+[data-testid="stFileUploaderDropzone"] {
+  background: #fff; border: 1px dashed #a9b7be; border-radius: 4px;
+}
+[data-testid="stExpander"] { border: 1px solid var(--line); border-radius: 4px; background: white; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 4px; box-shadow: none; background: white; }
+.workspace-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; padding: .4rem 0 .9rem; border-bottom: 1px solid var(--line); }
+.workspace-head .title { font-size: 1.65rem; font-weight: 650; letter-spacing: -.035em; }
+.workspace-head .subtitle { font-size: .82rem; color: var(--muted); margin-top: .2rem; }
+.workspace-head .state { font-size: .78rem; color: var(--accent); border-left: 2px solid var(--accent); padding: .35rem .6rem; white-space: nowrap; }
+.section-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-top: .7rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); }
+.empty-panel { min-height: 156px; background: #f0f2f3; border: 1px dashed #bdc8cd; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .4rem; color: var(--muted); padding: 1rem; text-align: center; border-radius: 3px; }
+.empty-panel strong { color: var(--ink); font-weight: 600; }
+.viewer-empty { min-height: 255px; background: #202930; color: #bac4ca; border-color: #48555e; }
+.viewer-empty strong { color: #edf1f3; }
+.score-table { width: 100%; border-collapse: collapse; background: white; font-size: .83rem; table-layout: fixed; }
+.score-table th { text-align: left; color: var(--muted); font-size: .72rem; font-weight: 600; background: #edf1f3; }
+.score-table td, .score-table th { border-bottom: 1px solid var(--line); padding: .5rem .6rem; }
+.score-table .pathology { width: 25%; overflow-wrap: anywhere; }
+.score-table .track-cell { width: 40%; }
+.score-table .number { width: 12%; text-align: right; font-variant-numeric: tabular-nums; }
+.score-table .status { width: 11%; text-align: right; }
+.track { position: relative; height: 12px; background: #e4e9eb; border-radius: 1px; }
+.fill { height: 100%; background: var(--accent); border-radius: 1px; }
+.fill.high { background: #9a4c36; }
+.marker { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #26333b; transform: translateX(-50%); }
+.above { font-weight: 600; color: #9a4c36; }
+.report-heading { border-bottom: 2px solid var(--accent); padding: .25rem 0 .65rem; margin-bottom: .5rem; }
+.report-heading strong { font-size: 1.18rem; font-weight: 650; }
+.report-heading div { color: var(--muted); font-size: .8rem; }
+.clinical-notice { position: fixed; bottom: 0; left: 0; right: 0; z-index: 999; background: #edf0f1; border-top: 1px solid #cbd4d8; font-size: .73rem; color: #46575e; padding: .55rem 1rem; text-align: center; }
+@media(max-width: 800px) {
+  [data-testid="stMainBlockContainer"] { padding: 1rem .75rem 5rem; }
+  .workspace-head { align-items: flex-start; flex-direction: column; }
+  [data-testid="stTabs"] [role="tablist"] { gap: .65rem; overflow-x: auto; }
+  .score-table td, .score-table th { padding: .4rem .25rem; font-size: .72rem; }
+}

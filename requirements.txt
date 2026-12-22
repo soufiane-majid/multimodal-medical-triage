@@ -1,0 +1,24 @@
+# === Deep learning (inférence CPU) ===
+torch
+torchvision
+numpy
+
+# === Traitement d'image ===
+pillow
+
+# === RAG : recherche de connaissances ===
+# langchain-core = le cœur de LangChain (fournit "Document")
+langchain-core
+sentence-transformers
+faiss-cpu
+
+# === Agent (orchestration + LLM DeepSeek) ===
+langgraph
+langchain-deepseek
+
+# === Interface ===
+streamlit
+
+# === Évaluation de l'agent (tableau de bord + traces) ===
+arize-phoenix
+openinference-instrumentation-langchain

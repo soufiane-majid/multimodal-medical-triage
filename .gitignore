@@ -6,8 +6,20 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Sécurité : garder un vrai .env hors du dépôt (le modèle est .env.example)
+# Notebook d'entraînement (pas nécessaire pour lancer l'app)
+*.ipynb
+
+# Secrets — clé API DeepSeek (jamais commitée)
+.streamlit/secrets.toml
 .env
+
+# Ancienne campagne d'évaluation (résultats historiques)
+agentique/evaluation/evaluation_results.json
+
+# Documents, rapport et notes internes (hors dépôt applicatif)
+docs/
+rapport/
+NOTE.txt
 
 # IDE / OS
 .idea/
@@ -21,5 +33,3 @@ torchinductor_*/
 .ipynb_checkpoints/
 *.log
 .pytest_cache/
-
-rapport/
